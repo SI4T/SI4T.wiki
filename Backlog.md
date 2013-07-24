@@ -1,5 +1,5 @@
 ## Introduction
-This project is under way, but by no means finished. The following is a brief list of items not in the current code base that will enable projects using SI4T to be more effective. If you are interested in contributing, we welcome contributions to the project in any form; from fixing issues to adding new features, and also welcome your own ideas and experience from the field in how SI4T can be improved whilst staying true to the [Project mission statement](./wiki#project-mission-statement). Contact the project owners if you wish to contribute: si4towners@gmail.com
+This project is under way, but by no means finished. The following is a brief list of items not in the current code base that will enable projects using SI4T to be more effective. If you are interested in contributing, we welcome contributions to the project in any form; from fixing issues to adding new features, and also welcome your own ideas and experience from the field in how SI4T can be improved whilst staying true to the [Project mission statement](../wiki#project-mission-statement). Contact the project owners if you wish to contribute: si4towners@gmail.com
 
 ## Indexing strategies
 * Notifying a crawler to index the content by visiting your website. This would work in much the same way as the current indexer implementation, with crawler specific notification classes being called by a storage extension to send add/update or remove directives for content and binaries.
@@ -16,4 +16,4 @@ This project is under way, but by no means finished. The following is a brief li
 * A more user friendly GUI for configuration in the CMS, so that editors can potentially determine what templates and fields get indexed, perhaps using application data and GUI extensions.
 
 ## More indexer implementations
-Currently there is only an [indexer implementation for Solr](../Solr). We would welcome projects using other search engines with SI4T to share their code as sister open source projects, to strengthen the SI4T offering, and help others be more efficient in delivering Tridion search integration projects.
+Currently there is only an [indexer implementation for Solr](../../Solr). We would welcome projects using other search engines with SI4T to share their code as sister open source projects, to strengthen the SI4T offering, and help others be more efficient in delivering Tridion search integration projects.
