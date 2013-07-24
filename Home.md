@@ -1,8 +1,8 @@
-This project is under construction. First release projected 6 June 2013.
+This wiki documentation is under construction.
 
 1. Installation
 2. Architecture
 3. FAQ
-4. Configuring What Gets Indexed
+4. [Configuring Templates : What Gets Indexed?](Configuring-Templates-:-What-Gets-Indexed%3F)
 5. Dynamic Component Presentations
 6. Design Decisions
