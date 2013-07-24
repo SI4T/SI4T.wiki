@@ -13,10 +13,10 @@ It is worth noting that providing a framework for querying and displaying search
 
 ## Wiki Index
 
-1. [Installation](./Installation)
-2. [Architecture](./Architecture)
-3. [FAQ](./FAQ)
-4. [Configuring Templates : What Gets Indexed?](./Configuring-Templates-:-What-Gets-Indexed%3F)
-5. [Dynamic Component Presentations](./Dynamic-Component-Presentations)
-6. [Design Decisions](./Design-Decisions)
-7. [Backlog](./Backlog)
+1. [Installation](wiki/Installation)
+2. [Architecture](wiki/Architecture)
+3. [FAQ](wiki/FAQ)
+4. [Configuring Templates : What Gets Indexed?](wiki/Configuring-Templates-:-What-Gets-Indexed%3F)
+5. [Dynamic Component Presentations](wiki/Dynamic-Component-Presentations)
+6. [Design Decisions](wiki/Design-Decisions)
+7. [Backlog](wiki/Backlog)
