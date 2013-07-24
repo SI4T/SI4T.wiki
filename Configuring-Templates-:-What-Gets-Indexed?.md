@@ -34,7 +34,7 @@ Quite often, not all component presentations on the page should be indexed. Your
 ## Including/Excluding individual component fields
 As mentioned before, by default all text fields are added to the **body** catch all indexing data field. It may be that you want to exclude certain fields (for example, if they are used for editorial purposes, or not displayed on the website), or even exclude all fields by default, and explicitly list the fields that we should include. This behaviour can be set either on TBB level (by adding parameters to your TBB), or at Component Template level, by adding metadata fields to your Component Templates. The parameters/metadata fields to add are as follows:
 
-* SearchIndexInclude (Field Processing Behaviour) – This field should have 2 values whose text should include the token [include] or [exclude]. These correspond to the two possible field processing behaviours:
+* SearchIndexInclude (Field Processing Behaviour) – This field should have 2 values whose text should include the token _[include]_ or _[exclude]_. These correspond to the two possible field processing behaviours:
  * [include] : Index all fields except those explicitly mentioned (note this is the default behaviour if the metadata is missing or not set)
  * [exclude] : Index only fields explicitly mentioned 
 * SearchIndexManagedFields (Included/Excluded Fields) – here you specify a comma delimited explicit list of XML field names to be included/excluded when indexing (depending on the value of the previous field). Note only content from text fields is indexed, so don’t worry about specifying date, number, link etc. fields.
