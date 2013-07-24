@@ -9,15 +9,15 @@ Both _Generate Index Data_ and Add _Index Data To Output_ are required to config
 
 Once you have created this TBB, add it to the **end** of any Page Templates for which you want search indexing to be enabled. If you run the Page Template in the template builder, you should see a package item created containing the indexing XML, and that the Output contains this XML data, as an HTML/XML comment at the beginning of the output (or as the first child of the root element if the output is XML). You will notice that a set of standard fields are generated:
 
-*url – the URL of the page
-*title – a value that is derived from a list of possible fields to query the metadata/component content
-*publicationid – the id of the publication the content is being published from
-*schemaid – the schema of the first component on the page
-*itemtype – 64, for pages
-*parentsgid – the parent structure group id 
-*sgid – a multivalue list of parent structure group ids
-*type – a utility field that can be used to partition the indexed data for different types of search. The default is 0, but others can be used if you create custom indexing logic (see below)
-*body – the catch all field for text content
+* url – the URL of the page
+* title – a value that is derived from a list of possible fields to query the metadata/component content
+* publicationid – the id of the publication the content is being published from
+* schemaid – the schema of the first component on the page
+* itemtype – 64, for pages
+* parentsgid – the parent structure group id 
+* sgid – a multivalue list of parent structure group ids
+* type – a utility field that can be used to partition the indexed data for different types of search. The default is 0, but others can be used if you create custom indexing logic (see below)
+* body – the catch all field for text content
 
 The default behaviour is to include all text content, so the **body ** field should contain a combination of all content from text fields in:
 * The page metadata
@@ -34,12 +34,23 @@ Quite often, not all component presentations on the page should be indexed. Your
 ## Including/Excluding individual component fields
 As mentioned before, by default all text fields are added to the **body** catch all indexing data field. It may be that you want to exclude certain fields (for example, if they are used for editorial purposes, or not displayed on the website), or even exclude all fields by default, and explicitly list the fields that we should include. This behaviour can be set either on TBB level (by adding parameters to your TBB), or at Component Template level, by adding metadata fields to your Component Templates. The parameters/metadata fields to add are as follows:
 
-*
-*
+* SearchIndexInclude (Field Processing Behaviour) – This field should have 2 values whose text should include the token [include] or [exclude]. These correspond to the two possible field processing behaviours:
+** [include] : Index all fields except those explicitly mentioned (note this is the default behaviour if the metadata is missing or not set)
+** [exclude] : Index only fields explicitly mentioned 
+* SearchIndexManagedFields (Included/Excluded Fields) – here you specify a comma delimited explicit list of XML field names to be included/excluded when indexing (depending on the value of the previous field). Note only content from text fields is indexed, so don’t worry about specifying date, number, link etc. fields.
 
 The [Example Component Template Metadata Schema](../blob/master/tbbs/xsd/Search%20Indexing%20Template%20Metadata.xsd) contains these fields, as does the [Example TBB Parameters Schema](../blob/master/tbbs/xsd/Search%20Indexing%20TBB%20Parameters.xsd)
 
 ## Custom field mapping
+For advanced searching, you may want to put the value of certain component fields into separate index fields (for example date fields for date search, or category fields for category filtering). This is possible by defining a field mapping. As with the including/excluding of specific fields, this is controlled by TBB parameter, or Component Template metadata values:
+
+* SearchIndexCustomFieldMap (Custom Field Map)
+
+The [Example Component Template Metadata Schema](../blob/master/tbbs/xsd/Search%20Indexing%20Template%20Metadata.xsd) contains this field, as does the [Example TBB Parameters Schema](../blob/master/tbbs/xsd/Search%20Indexing%20TBB%20Parameters.xsd)
+
+The format of this field is something like the following:
+
+
 
 ## Embedding linked content
 
