@@ -5,7 +5,7 @@ Before you start, you need to make sure you have installed/uploaded the SI4T.Tem
 The SI4T.Templating.dll contains the following TBBs:
 * **Generate Index Data** - builds XML containing indexing data, and pushes it into the package
 * **Add Index Data To Output** - takes the indexing data XML and inserts it in the published Output
-Both _Generate Index Data_ and Add _Index Data To Output_ are required to configure indexing. Its a good idea to create a new modular TBB: _Enable Search Indexing_ containing these (in the order mentioned) so that you do not have to add and configure both of these for every template you wish to use them in.
+Both _Generate Index Data_ and Add _Index Data To Output_ are required to configure indexing. Its a good idea to create a new modular TBB: **Enable Search Indexing** containing these (in the order mentioned) so that you do not have to add and configure both of these for every template you wish to use them in.
 
 Once you have created this TBB, add it to the **end** of any Page Templates for which you want search indexing to be enabled. If you run the Page Template in the template builder, you should see a package item created containing the indexing XML, and that the Output contains this XML data, as an HTML/XML comment at the beginning of the output (or as the first child of the root element if the output is XML). You will notice that a set of standard fields are generated:
 
