@@ -9,15 +9,15 @@ Both _Generate Index Data_ and Add _Index Data To Output_ are required to config
 
 Once you have created this TBB, add it to the **end** of any Page Templates for which you want search indexing to be enabled. If you run the Page Template in the template builder, you should see a package item created containing the indexing XML, and that the Output contains this XML data, as an HTML/XML comment at the beginning of the output (or as the first child of the root element if the output is XML). You will notice that a set of standard fields are generated:
 
-* url – the URL of the page
-* title – a value that is derived from a list of possible fields to query the metadata/component content
-* publicationid – the id of the publication the content is being published from
-* schemaid – the schema of the first component on the page
-* itemtype – 64, for pages
-* parentsgid – the parent structure group id 
-* sgid – a multivalue list of parent structure group ids
-* type – a utility field that can be used to partition the indexed data for different types of search. The default is 0, but others can be used if you create custom indexing logic (see below)
-* body – the catch all field for text content
+* **url** – the URL of the page
+* **title** – a value that is derived from a list of possible fields to query the metadata/component content
+* **publicationid** – the id of the publication the content is being published from
+* **schemaid** – the schema of the first component on the page
+* **itemtype** – 64, for pages
+* **parentsgid** – the parent structure group id 
+* **sgid** – a multivalue list of parent structure group ids
+* **type** – a utility field that can be used to partition the indexed data for different types of search. The default is 0, but others can be used if you create custom indexing logic (see below)
+* **body** – the catch all field for text content
 
 The default behaviour is to include all text content, so the **body ** field should contain a combination of all content from text fields in:
 * The page metadata
@@ -51,7 +51,7 @@ The [Example Component Template Metadata Schema](../blob/master/tbbs/xsd/Search%
 The format of the map definition is as follows:
 _indexFieldA:field1,field2|indexFieldB:field3|indexFieldC+:field4,field5_
 
-In the example above content or metadata fields with XML name _field1 _or _field2 _will be put into the search index field with name **indexFieldA**, _field3_ will be put into search field **indexFieldB**, and _field4 _and _field5 _will be put into **indexFieldC**, which allows multiple values (denoted by the +). Note that if multiple CMS fields map to a single-value index field, then the only the first matched field value will be added to the indexing data. For keyword, or component link fields, the indexed value will be the keyword or component (integer) item ID. 
+In the example above content or metadata fields with XML name _field1_ or _field2_ will be put into the search index field with name **indexFieldA**, _field3_ will be put into search field **indexFieldB**, and _field4_ and _field5_ will be put into **indexFieldC**, which allows multiple values (denoted by the +). Note that if multiple CMS fields map to a single-value index field, then the only the first matched field value will be added to the indexing data. For keyword, or component link fields, the indexed value will be the keyword or component (integer) item ID. 
 
 ## Embedding linked content
 Most content models feature linked content, which often belongs the component that links to it (and is thus rendered as part of the page containing the main component). If you wish to also index this linked content, you need to specify the which component link fields to "embed" content from. Again, this is controlled by TBB parameter, or Component Template metadata values:
