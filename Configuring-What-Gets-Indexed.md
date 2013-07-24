@@ -48,11 +48,19 @@ For advanced searching, you may want to put the value of certain component field
 
 The [Example Component Template Metadata Schema](../blob/master/tbbs/xsd/Search%20Indexing%20Template%20Metadata.xsd) contains this field, as does the [Example TBB Parameters Schema](../blob/master/tbbs/xsd/Search%20Indexing%20TBB%20Parameters.xsd)
 
-The format of this field is something like the following:
+The format of the map definition is as follows:
+_indexFieldA:field1,field2|indexFieldB:field3|indexFieldC+:field4,field5_
 
-
+In the example above content or metadata fields with XML name _field1 _or _field2 _will be put into the search index field with name **indexFieldA**, _field3_ will be put into search field **indexFieldB**, and _field4 _and _field5 _will be put into **indexFieldC**, which allows multiple values (denoted by the +). Note that if multiple CMS fields map to a single-value index field, then the only the first matched field value will be added to the indexing data. For keyword, or component link fields, the indexed value will be the keyword or component (integer) item ID. 
 
 ## Embedding linked content
+Most content models feature linked content, which often belongs the component that links to it (and is thus rendered as part of the page containing the main component). If you wish to also index this linked content, you need to specify the which component link fields to "embed" content from. Again, this is controlled by TBB parameter, or Component Template metadata values:
+
+* SearchIndexLinkFieldsToEmbed (Link fields to embed content from) 
+
+The [Example Component Template Metadata Schema](../blob/master/tbbs/xsd/Search%20Indexing%20Template%20Metadata.xsd) contains this field, as does the [Example TBB Parameters Schema](../blob/master/tbbs/xsd/Search%20Indexing%20TBB%20Parameters.xsd)
+
+This should contain a comma separated list of the XML names of component link fields to follow and read content from (using the same field mapping and inclusion/exclusion rules as previously outlined).
 
 ## Custom indexing logic
 The previously mentioned configuration options will probably cover 95% of your requirements, however there are always cases where very bespoke logic is required when generating the index data. The SI4T TBBs have been designed with this in mind. In order to have complete control over the index data generated, you can create your own TBB to generate the indexing data XML, and reuse the Add Index Data To Output TBB. It is recommended to add the SI4T.Templating source fields to your templating project (or add the SI4T.Templating.dll to the CMS server GAC), as there are many useful helper classes, which you can use or extend. For starters check out:
