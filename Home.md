@@ -13,6 +13,7 @@ It is worth noting that providing a framework for querying and displaying search
 
 ## Wiki Index
 
+1. [Quickstart Guide](wiki/Quickstart-Guide)
 1. [Installation](wiki/Installation)
 2. [Architecture](wiki/Architecture)
 3. [FAQ](wiki/FAQ)
