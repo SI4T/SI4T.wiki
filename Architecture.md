@@ -13,3 +13,9 @@ The main goals of the SI4T architecture are:
 * When content is unpublished it is removed from the index. If content is re-published, but with no indexing directives added, previous versions will be removed from the index (this enables content to be removed from the index without unpublishing).
 
 Note that as mentioned in the [Project Mission Statement](../wiki#project-mission-statement) the SI4T framework does not concern itself with querying and display of search results. This is functionality which varies greatly from one search engine to another, and from one project to another, so cannot form part of a generic integration framework. 
+
+## Scaling
+
+As the architecture makes use of standard SDL Tridion Content Delivery architecture elements, it scales in the same ways:
+
+![SI4T Scalability](./scaling.png)
