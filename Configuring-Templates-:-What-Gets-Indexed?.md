@@ -31,8 +31,16 @@ A common requirement is for certain pages not to show up in search results (perh
 ## Preventing certain component presentations from being indexed
 Quite often, not all component presentations on the page should be indexed. Your page might for example contain an article component, which is the main content for the page. Editors may add promotion and widget components to enrich the page, however this content may not be relevant from a search point of view. A _NoIndex_ Component Template metadata field, configured in the same way as the page metadata field above will enable you to prevent certain Component Templates from being indexed. Before you create it yourself, check out the [Example Component Template Metadata Schema](../blob/master/tbbs/xsd/Search%20Indexing%20Template%20Metadata.xsd) which contains this and other configuration metadata fields, which will be described in the following sections.
 
+You can also use Component Template priorities to control what gets indexed. If you add a _SearchIndexMinTemplatePrio_ parameter to your _Generate Index Data_ TBB, then only templates on or above a certain priority will be indexed. The values you can use are:
+
+* 100: Low and above
+* 200: Medium and above
+* 300: High only
+
+So, for example, if you only want to index the content from content detail CTs, and these are always High priority (to ensure dynamic linking always goes to the details page), then you could set this parameter to 300.
+
 ## Including/Excluding individual component fields
-As mentioned before, by default all text fields are added to the **body** catch all indexing data field. It may be that you want to exclude certain fields (for example, if they are used for editorial purposes, or not displayed on the website), or even exclude all fields by default, and explicitly list the fields that we should include. This behaviour can be set either on TBB level (by adding parameters to your TBB), or at Component Template level, by adding metadata fields to your Component Templates. The parameters/metadata fields to add are as follows:
+As mentioned before, by default all text fields are added to the **body** catch all indexing data field. It may be that you want to exclude certain fields (for example, if they are used for editorial purposes, or not displayed on the website), or even exclude all fields by default, and explicitly list the fields that we should include. This behaviour can be set either on TBB level (by adding parameters to your _Generate Index Data_ TBB), or at Component Template level, by adding metadata fields to your Component Templates. The parameters/metadata fields to add are as follows:
 
 * SearchIndexInclude (Field Processing Behaviour) – This field should have 2 values whose text should include the token _[include]_ or _[exclude]_. These correspond to the two possible field processing behaviours:
  * [include] : Index all fields except those explicitly mentioned (note this is the default behaviour if the metadata is missing or not set)
