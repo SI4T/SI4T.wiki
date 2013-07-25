@@ -9,7 +9,7 @@ Please read the documentation in this Wiki thoroughly, including the [quickstart
 
 ### I am not technical, but want to try this out/I need someone to do a Tridion/Search integration project for me - who can help?
 Hopefully there is enough information within this site for any experienced Tridion developer with some knowledge of your chosen search engine to help you. You can also contact the following people/organizations to request assistance:
-* Will Price (independent consultant)
+* [Will Price (independent consultant)](http://nl.linkedin.com/in/willpriceamsterdam/)
 * Raimond Kempees (independent consultant)
 
 ### What versions of Tridion can I use this with?
