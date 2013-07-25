@@ -18,4 +18,4 @@ Note that as mentioned in the [Project Mission Statement](../wiki#project-missio
 
 As the architecture makes use of standard SDL Tridion Content Delivery architecture elements, it scales in the same ways:
 
-![SI4T Scalability](./scaling.png)
+![SI4T Scalability](https://raw.github.com/SI4T/SI4T/master/docs/wiki-images/scaling.png)
