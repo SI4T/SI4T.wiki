@@ -1,5 +1,6 @@
 ## Goals
 The main goals of the SI4T architecture are:
+
 1. To extend/build using standard SDL Tridion architectural elements
 2. To be highly scalable
 3. To provide out-of-the-box functionality on a generic level, but capability to extend/customize to suit project or technology specific requirements
