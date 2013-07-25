@@ -2,7 +2,7 @@ Frequently Asked Questions
 
 ## General/Getting Started
 ### How can I contribute to the project?
-We welcome contributions to the project in any form; from fixing issues to adding new features. We have a [backlog of features] that we need help with implementing, and also welcome your own ideas and experience from the field in how SI4T can be improved whilst staying true to the [project mission statement](../wiki#project-mission-statement). Contact the project owners if you wish to contribute: si4towners@gmail.com
+We welcome contributions to the project in any form; from fixing issues to adding new features. We have a [backlog of features](./Backlog) that we need help with implementing, and also welcome your own ideas and experience from the field in how SI4T can be improved whilst staying true to the [project mission statement](../wiki#project-mission-statement). Contact the project owners if you wish to contribute: si4towners@gmail.com
 
 ### I am having trouble setting up SI4T, who can I contact to help?
 Please read the documentation in this Wiki thoroughly, including the [quickstart guide](./Quickstart-Guide) and this FAQ. If you still have problems, then contact the project owners stating clearly the things you have tried already and issue you are having and we will do our best to help you out.
