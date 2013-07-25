@@ -5,7 +5,7 @@ Frequently Asked Questions
 We welcome contributions to the project in any form; from fixing issues to adding new features. We have a [backlog of features](./Backlog) that we need help with implementing, and also welcome your own ideas and experience from the field in how SI4T can be improved whilst staying true to the [project mission statement](../wiki#project-mission-statement). Contact the project owners if you wish to contribute: si4towners@gmail.com
 
 ### I am having trouble setting up SI4T, who can I contact to help?
-Please read the documentation in this Wiki thoroughly, including the [quickstart guide](./Quickstart-Guide) and this FAQ. If you still have problems, then contact the project owners stating clearly the things you have tried already and issue you are having and we will do our best to help you out.
+Please read the documentation in this Wiki thoroughly, including the [quickstart guide](./Quickstart-Guide) and this FAQ. If you still have problems, then try posting a question on the [Tridion stack exchange site](http://tridion.stackexchange.com/) tagged with the tag **si4t**. As a last resort you can contact the project owners (si4towners@gmail.com) stating clearly the issue you are having and the things you have tried already and we will do our best to help you out if we have time. 
 
 ### I am not technical, but want to try this out/I need someone to do a Tridion/Search integration project for me - who can help?
 Hopefully there is enough information within this site for any experienced Tridion developer with some knowledge of your chosen search engine to help you. You can also contact the following people/organizations to request assistance:
