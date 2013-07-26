@@ -1,5 +1,10 @@
 Frequently Asked Questions
 
+1. [General/Getting Started] ("#generalgetting-started")
+2. [Architecture]("#architecture")
+3. [Setup/Configuration]("#setupconfiguration")
+4. [Development]("#development")
+
 ## General/Getting Started
 ### How can I contribute to the project?
 We welcome contributions to the project in any form; from fixing issues to adding new features. We have a [backlog of features](./Backlog) that we need help with implementing, and also welcome your own ideas and experience from the field in how SI4T can be improved whilst staying true to the [project mission statement](../wiki#project-mission-statement). Contact the project owners if you wish to contribute: si4towners@gmail.com
