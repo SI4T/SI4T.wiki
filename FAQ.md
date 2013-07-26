@@ -1,9 +1,9 @@
 Frequently Asked Questions
 
-1. [General/Getting Started] (#generalgetting-started)
-2. [Architecture](#architecture)
-3. [Setup/Configuration](#setupconfiguration)
-4. [Development](#development)
+1. [General/Getting Started] (FAQ#generalgetting-started)
+2. [Architecture](FAQ#architecture)
+3. [Setup/Configuration](FAQ#setupconfiguration)
+4. [Development](FAQ#development)
 
 ## General/Getting Started
 ### How can I contribute to the project?
