@@ -39,7 +39,7 @@ Yes - the indexer uses standard SDL Tridion publishing and deployment so you can
 ##Setup/Configuration
 
 ###How can I control which pages get indexed?
-By default, all pages which use a Page Template (PT) using the indexing TBBs will be indexed. You can obviously omit the TBBs from page templates that you do not wish to be indexed, however if you require a finer level of control you can add a NoIndex metadata field value (value can be anything) to individual pages. More on configuring indexing behaviour can be found in the [Template Configuration documentation](./Configuring-Templates-:-What-Gets-Indexed%3F).
+By default, all pages which use a Page Template (PT) using the indexing TBBs will be indexed. You can obviously omit the TBBs from page templates that you do not wish to be indexed, however if you require a finer level of control you can add a NoIndex metadata field value to individual pages. More on configuring indexing behaviour can be found in the [Template Configuration documentation](./Configuring-Templates-:-What-Gets-Indexed%3F).
 
 ###How can I control which component fields get indexed?
 By default, all text fields will be indexed into the catch all _body_ field. If there are fields you do not wish to be indexed, you can configure these at a global or template level using TBB parameters, or using template metadata. You can also reverse the default behaviour so that only specified fields are indexed. More on configuring indexing behaviour can be found in the [Template Configuration documentation](./Configuring-Templates-:-What-Gets-Indexed%3F).
