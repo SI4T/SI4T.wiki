@@ -75,3 +75,4 @@ The previously mentioned configuration options will probably cover 90% of your r
 * SearchData.cs - class used to serialize content to XML
 * FieldProcessor.cs - class used to control how component/metadata fields are processed
 * ExtensionMethods.cs - extension methods on Tridion objects to aid indexing logic, for example bool RepositoryLocalObject.IsIndexed()
+A simple example of an extended indexing TBB can be found here: https://gist.github.com/willprice76/7203848#file-generateindexdatawithsgmetadata-cs - this adds the page's Structure Group metadata to the indexing data
