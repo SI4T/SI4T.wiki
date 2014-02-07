@@ -53,7 +53,7 @@ By default, all text fields will be indexed into the catch all _body_ field. If 
 Yes. SI4T automatically indexes standard useful fields like url, title, publicationid however you can define whatever fields you like in your index schema/field definition, and map schema fields to them by using template parameters/metadata. More on configuring indexing behaviour can be found in the [Template Configuration documentation](./Configuring-Templates-:-What-Gets-Indexed%3F).
 
 ###How do I remove a page from the index?
-If you no longer want to index a page, you do not have to un-publish it, simply configure the page not to be indexed and republish it. The absence of indexing directives will ensure that SI4T removes the page from the index.
+If you do not need the page anymore, then simply un-publish it, and it will be removed from the index. If you want to keep the page on your site, but no longer want to index it, simply configure the page not to be indexed and republish it. The absence of indexing directives will ensure that SI4T removes the page from the index.
 
 ##Development
 
